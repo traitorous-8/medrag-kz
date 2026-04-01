@@ -1,0 +1,11 @@
+# MedRAG KZ — Python dependencies
+# Pinned to minimum versions; exact installed versions shown in comments.
+# Install with: pip install -r requirements.txt
+
+langchain>=0.3.0          # installed: 1.2.14
+langchain-openai>=0.2.0   # installed: latest
+langchain-community>=0.3.0
+chromadb>=0.5.23          # installed: 1.5.5 (pre-built wheel for Python 3.12)
+openai>=1.45.0
+pymupdf>=1.24.10          # PyMuPDF — Cyrillic-safe PDF extraction
+streamlit>=1.38.0
